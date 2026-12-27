@@ -1,0 +1,14 @@
+<resources>
+    <color name="plum">#7955D9</color>
+    <color name="plum_dark">#6240C4</color>
+    <color name="lavender">#F1EDFF</color>
+    <color name="ink">#252231</color>
+    <color name="muted">#777482</color>
+    <color name="surface">#FAF9FC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="line">#ECE9F1</color>
+    <color name="pink_soft">#FFE7DA</color>
+    <color name="blue_soft">#E5E8FF</color>
+    <color name="yellow_soft">#FFF0C8</color>
+    <color name="green_soft">#E5F5E9</color>
+</resources>

@@ -1,0 +1,53 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/surface">
+ <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+  <ScrollView android:id="@+id/homePanel" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="19dp">
+    <TextView android:id="@+id/greeting" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Hello, cat lover!" android:textColor="@color/ink" android:textSize="22sp" android:textStyle="bold"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ready to pamper your kitty?" android:textColor="@color/muted" android:layout_marginTop="3dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="150dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="18dp" android:background="@drawable/button_plum" android:layout_marginTop="19dp">
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Good care,\nhappy cats." android:textColor="@color/white" android:textSize="23sp" android:textStyle="bold"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gentle grooming &amp; wellness" android:textColor="#E8DFFF" android:textSize="12sp" android:layout_marginTop="8dp"/>
+     </LinearLayout>
+     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="😻" android:textSize="54sp"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Our lovely cats" android:textColor="@color/ink" android:textSize="19sp" android:textStyle="bold" android:layout_marginTop="22dp" android:layout_marginBottom="10dp"/>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="170dp" android:scrollbars="none">
+     <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="horizontal">
+      <include layout="@layout/cat_card_milo"/>
+      <include layout="@layout/cat_card_luna"/>
+      <include layout="@layout/cat_card_coco"/>
+      <include layout="@layout/cat_card_nala"/>
+     </LinearLayout>
+    </HorizontalScrollView>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Popular services" android:textColor="@color/ink" android:textSize="19sp" android:textStyle="bold" android:layout_marginTop="21dp" android:layout_marginBottom="9dp"/>
+    <include layout="@layout/service_bath"/>
+    <include layout="@layout/service_groom"/>
+    <Button android:id="@+id/bookFromHome" android:layout_width="match_parent" android:layout_height="54dp" android:text="Book an appointment" android:textColor="@color/white" android:textStyle="bold" android:background="@drawable/button_plum" android:layout_marginTop="14dp" android:layout_marginBottom="12dp"/>
+   </LinearLayout>
+  </ScrollView>
+  <ScrollView android:id="@+id/bookingsPanel" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="My bookings" android:textColor="@color/ink" android:textSize="25sp" android:textStyle="bold"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your cat’s upcoming care, all in one place." android:textColor="@color/muted" android:layout_marginTop="4dp" android:layout_marginBottom="15dp"/>
+    <LinearLayout android:id="@+id/bookingList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+   </LinearLayout>
+  </ScrollView>
+  <ScrollView android:id="@+id/profilePanel" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your profile" android:textColor="@color/ink" android:textSize="25sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/profileInitial" android:layout_width="76dp" android:layout_height="76dp" android:gravity="center" android:text="🐱" android:textSize="32sp" android:background="@drawable/card_lavender" android:layout_marginTop="32dp"/>
+    <TextView android:id="@+id/profileName" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Cat lover" android:textColor="@color/ink" android:textSize="20sp" android:textStyle="bold" android:layout_marginTop="14dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Purrfect Care member" android:textColor="@color/muted" android:layout_marginTop="4dp"/>
+    <TextView android:id="@+id/bookingCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Appointments · 0 saved bookings" android:textColor="@color/ink" android:padding="18dp" android:background="@drawable/card_white" android:layout_marginTop="25dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Favorite clinic · Purrfect Care Cat Studio" android:textColor="@color/ink" android:padding="18dp" android:background="@drawable/card_white" android:layout_marginTop="10dp"/>
+    <Button android:id="@+id/logoutButton" android:layout_width="match_parent" android:layout_height="52dp" android:text="Log out" android:textColor="@color/plum" android:layout_marginTop="22dp"/>
+   </LinearLayout>
+  </ScrollView>
+ </FrameLayout>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="62dp" android:orientation="horizontal" android:background="@color/white" android:elevation="8dp">
+  <TextView android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="⌂\nHome" android:textColor="@color/plum" android:textSize="13sp"/>
+  <TextView android:id="@+id/navBookings" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="▣\nBookings" android:textColor="@color/muted" android:textSize="13sp"/>
+  <TextView android:id="@+id/navProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="♙\nProfile" android:textColor="@color/muted" android:textSize="13sp"/>
+ </LinearLayout>
+</LinearLayout>

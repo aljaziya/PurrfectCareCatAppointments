@@ -1,0 +1,25 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/surface" android:fillViewport="true">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+  <TextView android:id="@+id/backButton" android:layout_width="wrap_content" android:layout_height="42dp" android:gravity="center_vertical" android:text="‹   Back" android:textColor="@color/plum" android:textSize="16sp"/>
+  <TextView android:id="@+id/bookingTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Book a visit" android:textColor="@color/ink" android:textSize="25sp" android:textStyle="bold"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Let’s plan a happy cat day." android:textColor="@color/muted" android:layout_marginTop="5dp" android:layout_marginBottom="18dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Owner name" android:textColor="@color/ink" android:textStyle="bold" android:textSize="13sp" android:layout_marginBottom="6dp"/>
+  <EditText android:id="@+id/owner" android:layout_width="match_parent" android:layout_height="54dp" android:hint="Your name" android:inputType="textPersonName" android:singleLine="true" android:paddingHorizontal="14dp" android:background="@drawable/card_white"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Phone number" android:textColor="@color/ink" android:textStyle="bold" android:textSize="13sp" android:layout_marginTop="13dp" android:layout_marginBottom="6dp"/>
+  <EditText android:id="@+id/phone" android:layout_width="match_parent" android:layout_height="54dp" android:hint="Phone number" android:inputType="phone" android:singleLine="true" android:paddingHorizontal="14dp" android:background="@drawable/card_white"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose your cat" android:textColor="@color/ink" android:textStyle="bold" android:textSize="13sp" android:layout_marginTop="13dp" android:layout_marginBottom="6dp"/>
+  <Spinner android:id="@+id/catSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:background="@drawable/card_white" android:paddingHorizontal="10dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose a service" android:textColor="@color/ink" android:textStyle="bold" android:textSize="13sp" android:layout_marginTop="13dp" android:layout_marginBottom="6dp"/>
+  <Spinner android:id="@+id/serviceSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:background="@drawable/card_white" android:paddingHorizontal="10dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Date" android:textColor="@color/ink" android:textStyle="bold" android:textSize="13sp" android:layout_marginTop="13dp" android:layout_marginBottom="6dp"/>
+  <Button android:id="@+id/dateButton" android:layout_width="match_parent" android:layout_height="52dp" android:text="Choose date" android:textColor="@color/ink" android:gravity="start|center_vertical" android:paddingHorizontal="14dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Time" android:textColor="@color/ink" android:textStyle="bold" android:textSize="13sp" android:layout_marginTop="13dp" android:layout_marginBottom="6dp"/>
+  <Spinner android:id="@+id/timeSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:background="@drawable/card_white" android:paddingHorizontal="10dp"/>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="60dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="15dp" android:background="@drawable/card_lavender" android:layout_marginTop="17dp">
+   <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Estimated total" android:textColor="@color/ink" android:textStyle="bold"/>
+   <TextView android:id="@+id/totalPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="$25" android:textColor="@color/plum" android:textSize="21sp" android:textStyle="bold"/>
+  </LinearLayout>
+  <Button android:id="@+id/saveButton" android:layout_width="match_parent" android:layout_height="54dp" android:text="Confirm booking" android:textColor="@color/white" android:textStyle="bold" android:background="@drawable/button_plum" android:layout_marginTop="18dp"/>
+  <Button android:id="@+id/resetButton" android:layout_width="match_parent" android:layout_height="48dp" android:text="Reset fields" android:textColor="@color/plum" android:layout_marginBottom="12dp"/>
+ </LinearLayout>
+</ScrollView>

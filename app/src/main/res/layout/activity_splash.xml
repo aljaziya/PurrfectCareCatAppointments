@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:background="@color/plum" android:padding="28dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🐾" android:textSize="72sp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Purrfect Care" android:textColor="@color/white" android:textSize="32sp" android:textStyle="bold" android:layout_marginTop="14dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="A little care goes a long way" android:textColor="#E8DFFF" android:textSize="15sp" android:layout_marginTop="8dp"/>
+</LinearLayout>
